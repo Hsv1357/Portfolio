@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f0e6">
+  <meta name="description" content="Cybersecurity project hub of Srivignesh Hajari — practical work in threat detection, phishing investigation and security operations.">
+  <title>Srivignesh Hajari | Cybersecurity Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="deco deco-dots" aria-hidden="true"></div>
+  <div class="deco deco-ring" aria-hidden="true"></div>
+  <div class="deco deco-blob deco-blob-one" aria-hidden="true"></div>
+  <div class="deco deco-blob deco-blob-two" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Srivignesh Hajari home">
+      <span class="brand-mark">SH</span>
+      <span class="brand-name">Srivignesh Hajari <span>/ security portfolio</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" id="mainNav">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#learning">Learning</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact" class="nav-contact">Contact <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> CYBERSECURITY · HANDS-ON LEARNING</div>
+        <h1>Srivignesh <span class="hl">Hajari<i>.</i></span></h1>
+        <p class="hero-role"><span>Cybersecurity Enthusiast</span> <em>/</em> <span>Aspiring SOC Analyst</span></p>
+        <p class="hero-intro">I learn security by investigating, building and breaking things in controlled labs. My current focus is threat detection, security operations and digital forensics.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my projects <span>↘</span></a>
+          <a class="button button-quiet" href="#contact">Get in touch <span>↗</span></a>
+        </div>
+        <div class="social-line">
+          <a href="https://github.com/Hsv1357" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/srivignesh-hajari-a72882313/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <a href="hsv1001007@gmail.com">Email ↗</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="terminal-window">
+          <div class="terminal-top">
+            <div class="window-dots"><b></b><b></b><b></b></div>
+            <span>analyst@workspace: ~</span>
+            <span class="terminal-lock">⌑</span>
+          </div>
+          <div class="terminal-body">
+            <p class="terminal-muted"># current focus</p>
+            <p><span class="prompt">$</span> whoami</p>
+            <p class="terminal-output">srivignesh_hajari</p>
+            <p><span class="prompt">$</span> cat focus.txt</p>
+            <ul>
+              <li>Threat detection</li>
+              <li>Phishing investigation</li>
+              <li>Windows event analysis</li>
+              <li>Digital forensics</li>
+            </ul>
+            <p><span class="prompt">$</span> <span class="cursor"></span></p>
+          </div>
+          <div class="terminal-foot"><span><span class="status-dot"></span> LAB MODE</span><span>LEARN · TEST · DOCUMENT</span></div>
+        </div>
+        <div class="orbit-tag tag-top"><b>01</b> <span>INVESTIGATE</span></div>
+        <div class="orbit-tag tag-bottom"><b>02</b> <span>DETECT</span></div>
+        <div class="hero-badge" aria-hidden="true">
+          <svg viewBox="0 0 88 88"><circle cx="44" cy="44" r="42" fill="#ffbf2f" stroke="#151a30" stroke-width="2"/><path d="M44 22l16 6v14c0 11-7 18-16 22-9-4-16-11-16-22V28l16-6z" fill="#fffdf8" stroke="#151a30" stroke-width="2"/><path d="M37 44l5 5 10-11" fill="none" stroke="#2d5bff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>THREAT DETECTION</span><i>✦</i><span>PHISHING INVESTIGATION</span><i>✦</i><span>WINDOWS EVENT ANALYSIS</span><i>✦</i><span>DIGITAL FORENSICS</span><i>✦</i><span>SIEM</span><i>✦</i><span>INCIDENT RESPONSE</span><i>✦</i>
+        <span>THREAT DETECTION</span><i>✦</i><span>PHISHING INVESTIGATION</span><i>✦</i><span>WINDOWS EVENT ANALYSIS</span><i>✦</i><span>DIGITAL FORENSICS</span><i>✦</i><span>SIEM</span><i>✦</i><span>INCIDENT RESPONSE</span><i>✦</i>
+      </div>
+    </div>
+
+    <section class="section-wrap about-section reveal" id="about">
+      <div class="section-kicker"><b>01</b> THE PERSON BEHIND THE LABS</div>
+      <div class="about-grid">
+        <div>
+          <h2>Curiosity is my<br><span class="marker">starting point.</span></h2>
+        </div>
+        <div class="about-copy">
+          <p class="lead">I'm an aspiring cybersecurity professional who prefers learning by doing — examining evidence, understanding how attacks work and figuring out how to detect them.</p>
+          <p>I’m especially interested in Security Operations, threat detection and digital forensics. I enjoy hands-on labs, network-focused security exercises and turning what I learn into documented projects. I’m currently strengthening my skills in security monitoring, incident investigation and security automation.</p>
+          <p>My goal is to begin in a SOC Analyst, Cybersecurity Analyst or Security Operations role, where I can keep learning while contributing to a team that protects real systems.</p>
+          <div class="interest-tags">
+            <span>NETWORK SECURITY</span><span>OWASP TOP 10</span><span>BURP SUITE</span><span>LINUX</span><span>INCIDENT RESPONSE</span><span>SIEM</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects-section" id="projects">
+      <div class="section-wrap reveal">
+        <div class="section-kicker"><b>02</b> WORKBENCH</div>
+        <div class="section-heading-row">
+          <div>
+            <h2>Projects &amp; <span class="hl-coral">investigations.</span></h2>
+            <p class="section-subtitle">Practical work, documented from objective to outcome.</p>
+          </div>
+          <span class="count-label">02 FEATURED PROJECTS</span>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card" data-project="phishing" tabindex="0" role="button" aria-label="View Phishing Email Investigation details">
+            <div class="project-art phishing-art">
+              <div class="art-top"><span>CASE FILE / 001</span><span>EMAIL SECURITY</span></div>
+              <div class="mail-icon" aria-hidden="true">
+                <svg viewBox="0 0 120 84">
+                  <rect x="4" y="6" width="112" height="72" rx="12" fill="#fffdf8" stroke="#151a30" stroke-width="3"/>
+                  <path d="M10 14l50 36 50-36" fill="none" stroke="#151a30" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="92" cy="64" r="15" fill="#2d5bff" stroke="#151a30" stroke-width="3"/>
+                  <path d="M92 57v9m0 4v.5" stroke="#fffdf8" stroke-width="3.4" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div class="art-bottom"><span>IOC ANALYSIS</span><span>● INVESTIGATION</span></div>
+            </div>
+            <div class="project-card-content">
+              <div class="card-meta"><span>THREAT INVESTIGATION</span><span>01 — 02</span></div>
+              <h3>Phishing Email Investigation &amp; IOC Analysis</h3>
+              <p>Investigating a simulated suspicious email, extracting indicators and using threat intelligence to reach a reasoned verdict.</p>
+              <div class="tool-pills"><span>VirusTotal</span><span>CyberChef</span><span>Email headers</span></div>
+              <div class="card-link">Explore investigation <span>↗</span></div>
+            </div>
+          </article>
+
+          <article class="project-card" data-project="soc" tabindex="0" role="button" aria-label="View Home SOC Lab details">
+            <div class="project-art soc-art">
+              <div class="art-top"><span>LAB / 002</span><span>DETECTION ENGINEERING</span></div>
+              <div class="chart-art" aria-hidden="true">
+                <div class="chart-label">EVENT ACTIVITY <span>● LIVE VIEW</span></div>
+                <div class="chart-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                <div class="chart-line"></div>
+              </div>
+              <div class="art-bottom"><span>WINDOWS TELEMETRY</span><span>● LAB ENVIRONMENT</span></div>
+            </div>
+            <div class="project-card-content">
+              <div class="card-meta"><span>HOME LAB / SIEM</span><span>02 — 02</span></div>
+              <h3>Home SOC / Threat Detection Lab</h3>
+              <p>A mini SOC environment to generate Windows security events, collect telemetry and investigate suspicious PowerShell activity.</p>
+              <div class="tool-pills"><span>Sysmon</span><span>Splunk</span><span>PowerShell</span></div>
+              <div class="card-link">Explore lab build <span>↗</span></div>
+            </div>
+          </article>
+        </div>
+
+        <p class="evidence-note"><span>↳</span> Project details include evidence slots. Add your real repository, screenshots and write-ups before sharing.</p>
+      </div>
+    </section>
+
+    <section class="section-wrap learning-section reveal" id="learning">
+      <div class="section-kicker"><b>03</b> CONTINUOUS PRACTICE</div>
+      <div class="section-heading-row">
+        <div>
+          <h2>Learning in the <span class="hl-mint">lab.</span></h2>
+          <p class="section-subtitle">Hands-on practice is shown separately from formal certifications.</p>
+        </div>
+      </div>
+      <div class="learning-grid">
+        <div class="learning-main">
+          <div class="learning-icon">⌘</div>
+          <div class="learning-content">
+            <span class="mini-label">PRACTICAL LEARNING</span>
+            <h3>Learning by doing.</h3>
+            <p>Building practical familiarity through controlled labs, security exercises and independent experimentation.</p>
+            <div class="learning-topics">
+              <span>Networking fundamentals</span><span>Metasploitable practice</span><span>OWASP Top 10</span><span>Burp Suite</span><span>Linux environments</span><span>Threat investigation</span>
+            </div>
+          </div>
+        </div>
+        <div class="learning-stats">
+          <div class="stat-block stat-amber">
+            <span class="stat-number">—</span>
+            <span class="stat-caption">LABS / ROOMS COMPLETED</span>
+            <p>Update this count when you have a verified total.</p>
+          </div>
+          <div class="stat-block stat-blue">
+            <span class="stat-number">THM</span>
+            <span class="stat-caption">TRYHACKME PROFILE</span>
+            <p>Add your public profile URL when ready.</p>
+            <a class="text-link placeholder-link" href="#" data-placeholder="TryHackMe profile">Add profile link ↗</a>
+          </div>
+        </div>
+      </div>
+      <div class="learning-footnote">No lab completion is presented as a certification. Add selected room write-ups and evidence as you publish them.</div>
+    </section>
+
+    <section class="section-wrap certification-section reveal" id="certifications">
+      <div class="section-kicker"><b>04</b> FOUNDATIONS</div>
+      <div class="section-heading-row">
+        <div>
+          <h2>Certifications &amp; <span class="hl-violet">study.</span></h2>
+          <p class="section-subtitle">Formal learning that supports the practical work.</p>
+        </div>
+      </div>
+      <div class="cert-list">
+        <article class="cert-row">
+          <div class="cert-index">C / 01</div>
+          <div class="cert-main">
+            <h3>Networking Basics</h3>
+            <p>Cisco · Built a foundation in networking concepts that support understanding of network traffic, connectivity and security.</p>
+            <div class="cert-topics"><span>Networking fundamentals</span><span>Network concepts</span></div>
+          </div>
+          <a href="#" class="cert-evidence placeholder-link" data-placeholder="Networking Basics certificate">Certificate link <span>↗</span></a>
+        </article>
+        <article class="cert-row">
+          <div class="cert-index">C / 02</div>
+          <div class="cert-main">
+            <h3>CCNA</h3>
+            <p>Cisco · Add the exact course or certification title and details here so visitors can distinguish training from an earned industry certification.</p>
+            <div class="cert-topics"><span>Routing &amp; switching</span><span>Network infrastructure</span></div>
+          </div>
+          <a href="#" class="cert-evidence placeholder-link" data-placeholder="CCNA certificate">Certificate link <span>↗</span></a>
+        </article>
+      </div>
+      <p class="small-disclaimer">Replace each certificate placeholder with the verifiable credential URL. Keep the exact credential title as printed on the certificate.</p>
+    </section>
+
+    <section class="section-wrap community-section reveal" id="community">
+      <div class="section-kicker"><b>05</b> BEYOND THE TERMINAL</div>
+      <div class="community-panel">
+        <div class="community-symbol">◎</div>
+        <div>
+          <h2>Community &amp; <span>contributions.</span></h2>
+          <p>No awards, volunteering or community contributions have been supplied yet. This space is reserved for meaningful contributions, competition results, talks or mentoring — with evidence and impact, not just titles.</p>
+          <span class="coming-label">READY FOR YOUR NEXT MILESTONE</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="section-wrap contact-inner reveal">
+        <div class="section-kicker light"><b>06</b> OPEN CHANNEL</div>
+        <div class="contact-grid">
+          <div>
+            <h2>Let's talk<br><span>security.</span></h2>
+            <p>Interested in SOC operations, threat detection or practical security work? I’d be glad to connect, share what I’m building and learn from others in the field.</p>
+          </div>
+          <div class="contact-links">
+            <a href="hsv1001007@gmail.com"><span>EMAIL</span><strong>hsv1001007@gmail.com</strong><i>↗</i></a>
+            <a href="https://github.com/Hsv1357" target="_blank" rel="noreferrer"><span>GITHUB</span><strong>Hsv1357</strong><i>↗</i></a>
+            <a href="https://www.linkedin.com/in/srivignesh-hajari-a72882313/" target="_blank" rel="noreferrer"><span>LINKEDIN</span><strong>Sri Vignesh Hajari</strong><i>↗</i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="section-wrap footer-inner">
+      <a class="brand" href="#home"><span class="brand-mark">SH</span></a>
+      <span>BUILT WITH CURIOSITY. DOCUMENTED WITH PURPOSE.</span>
+      <span>© <span id="year"></span> SRIVIGNESH HAJARI</span>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true">
+    <section class="project-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close project details">×</button>
+      <div class="modal-kicker" id="modalKicker"></div>
+      <h2 id="modalTitle"></h2>
+      <p class="modal-summary" id="modalSummary"></p>
+      <div class="modal-content-grid" id="modalContent"></div>
+      <div class="evidence-panel">
+        <div><span class="mini-label">PROJECT EVIDENCE</span><h3>Inspect the work.</h3></div>
+        <div class="evidence-links" id="modalEvidence"></div>
+      </div>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
